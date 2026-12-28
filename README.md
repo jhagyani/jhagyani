@@ -45,7 +45,7 @@ Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
 **AI-Assisted 4G/5G Network Intelligence & Troubleshooting Copilot**
 
-A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser. https://lnkd.in/p/g8ttmYmR
+A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser. [🔗LinkedIn Project Showcase](https://lnkd.in/p/g8ttmYmR)
 
 Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processing.
 
@@ -56,7 +56,7 @@ Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processi
 ### [4G/5G Feature Trial Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
 **Network-level and cell-level feature trial assessment**
 
-A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries. https://lnkd.in/p/gYxSt4NM
+A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries. [🔗LinkedIn Project Showcase](https://lnkd.in/p/gYxSt4NM)
 
 Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows. 
 
