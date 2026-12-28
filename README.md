@@ -1,70 +1,98 @@
 <div align="center">
 
 # Gyanendra Kumar
-### Telecom RAN Planning & Optimization | 4G/5G | AI & Automation
 
-**Engineering the Future of RAN with AI**
+### Telecom Engineering | AI Automation | Python Development
 
-![Telecom AI banner](assets/telecom-ai-banner.jpg)
+**Bridging 19+ years of RAN engineering experience with practical AI-powered solutions**
 
 [![GitHub](https://img.shields.io/badge/GitHub-jhagyani-181717?logo=github)](https://github.com/jhagyani)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gyanendra%20Kumar-0A66C2?logo=linkedin)](https://www.linkedin.com/in/gyanendra-kumar-9516b259/)
 
 </div>
 
+---
+
 ## 👋 About Me
 
-I'm **Gyanendra Kumar**, a telecom RAN planning and optimization professional with **15+ years of experience** in 5G, LTE/VoLTE, network performance, and radio optimization across multi-vendor environments.
+I am a Telecom and Network Engineering professional with **19+ years of experience** in RAN planning, optimization, network performance and multi-vendor 4G/5G technologies.
 
-I'm exploring how **AI, machine learning, analytics and automation** can turn network KPIs into actionable engineering insights. My goal is to combine field-tested RAN expertise with practical, transparent decision-support tools.
+I am building on that engineering foundation by developing practical skills and applications in **Python, AI integration and workflow automation**. My work brings together domain expertise, data analytics and software development to make complex engineering workflows more efficient and actionable.
 
-> **AI augments engineering judgment.** The most valuable solutions combine domain expertise, trustworthy data and explainable recommendations.
+> **My approach:** Combine engineering experience, trustworthy data and useful automation to solve real operational problems.
 
-## 🎯 Current Focus
+## 🎯 What I Work On
 
-- 📡 4G/5G radio network planning, optimization and capacity engineering
-- 📈 Busy-hour KPI analytics, congestion detection and forecasting
-- 🔍 Root cause investigation and engineering evidence correlation
-- 🤖 Applied AI and automation for practical RAN workflows
-- 🧭 From reactive troubleshooting to predictive optimization
+- 📡 **Telecom engineering:** LTE/5G NR, RAN performance, optimization, capacity and mobility.
+- 📊 **Engineering analytics:** KPI analysis, cell screening, feature-trial assessment and evidence correlation.
+- 🤖 **AI-enabled workflows:** LLM-assisted investigation, engineering knowledge retrieval and decision support.
+- 🐍 **Application development:** Python, Django, JavaScript and browser-based engineering tools.
+- ⚙️ **Automation:** Turning repetitive analysis and reporting tasks into repeatable workflows.
 
-## 🧰 Engineering & Technology
+## 🚀 Featured Projects
 
-**Telecom:** 5G NR · LTE/VoLTE · RAN Optimization · KPI Analysis · Capacity Planning · Mobility · RCA  
-**AI & Analytics:** Python · Machine Learning · Data Analysis · Forecasting · Explainable Insights  
-**Apps & Visualization:** Streamlit · Interactive Dashboards · Excel-based KPI Workflows
+### [CellCap AI](https://github.com/jhagyani/CellCap-AI)
+**Predictive RAN Capacity Intelligence & Optimization Platform**
 
-## 🚀 Selected Projects
+An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking.
 
-### 📊 CellCap AI | 4G/5G Cell Congestion & Capacity Predictor
-A busy-hour-focused network analytics and forecasting application, designed to help engineers screen congestion risk, compare forecasting approaches and visualize capacity trends.
+### [RANova AI](https://github.com/jhagyani/RANova-AI)
+**Offline-first LTE/5G Network Intelligence & Investigation**
 
-**Highlights:** Busy-hour KPI views · Cell congestion summaries · Model comparison · Engineering-friendly charts
+A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser.
 
-*Repository and live-demo links can be added here once their public URLs are confirmed.*
+### [4G/5G Feature Trial Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
+**Network-level and cell-level feature trial assessment**
 
-### 🔎 RAN Insight | AI-Assisted Root Cause Analyzer
-An engineering investigation concept combining cell KPI screening, related evidence and optional AI-generated explanations to support root cause analysis.
+A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries.
 
-**Highlights:** Cell-level investigation · KPI screening · Evidence correlation · Engineering briefs
+### RAN Troubleshooting Copilot
+**Telecom knowledge and troubleshooting project**
 
-*Repository link can be added here once its public URL is confirmed.*
+A private development project exploring document-based telecom knowledge extraction and AI-assisted LTE troubleshooting workflows. The repository is private and is not publicly accessible.
 
-### 🧪 [4G/5G Feature Trial KPI Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
-An interactive project for assessing KPI changes around telecom feature trials.
+## 🧰 Technology & Domain
 
-## 🔄 How I Approach Telecom AI
+| Area | Technologies and experience |
+|---|---|
+| Telecom | LTE, 5G NR, RAN Planning, Optimization, KPI Analysis, Capacity Engineering |
+| Programming | Python, JavaScript, HTML, CSS |
+| Backend | Django, SQLite |
+| AI | OpenAI API, LLM integration, AI-assisted engineering workflows |
+| Data & reporting | Excel, data analysis, interactive dashboards, engineering reports |
+| Tools | Git, GitHub, VS Code |
 
-**Network data → KPI quality checks → Engineering analysis → Predictive insights → Human-reviewed action**
+## 🔎 How I Approach Engineering Automation
+
+```text
+Real-world engineering challenge
+             ↓
+       Data and evidence
+             ↓
+     KPI / domain analysis
+             ↓
+   Engineering intelligence
+             ↓
+       AI assistance
+             ↓
+   Practical automation
+             ↓
+    Human-reviewed action
+```
 
 ## ✍️ Knowledge Sharing
 
-I write about the evolving role of RAN engineers, AI-assisted optimization and the shift from reactive to predictive network operations through my LinkedIn newsletter **RAN Reimagined**.
+I share perspectives on the changing role of RAN engineers, AI-assisted optimization and the future of network operations through my LinkedIn activity and newsletter.
 
 ## 🤝 Connect
 
-- [LinkedIn](https://www.linkedin.com/in/gyanendra-kumar-9516b259/)
-- [GitHub](https://github.com/jhagyani)
+- **LinkedIn:** [Gyanendra Kumar](https://www.linkedin.com/in/gyanendra-kumar-9516b259/)
+- **GitHub:** [@jhagyani](https://github.com/jhagyani)
 
 ---
-<div align="center"><sub>Visual in this file was generated with Microsoft Copilot.</sub></div>
+
+<div align="center">
+
+*Building practical solutions at the intersection of Telecom, AI and Automation.*
+
+</div>
