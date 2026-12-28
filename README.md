@@ -13,9 +13,11 @@
 
 ## 👋 About Me
 
-I am a Telecom Engineering and AI Automation professional with 19+ years of experience in wireless network engineering, technical solution development, network performance optimization and engineering problem-solving.
+I am a Telecom Engineering and AI Automation professional with 19+ years of experience in wireless network engineering, RAN planning and optimization, network performance and technical solution development.
 
-My career has involved working with leading telecom technology environments, including Nokia, Huawei and Ericsson, supporting network operators and projects across multiple international markets.
+Having worked across Nokia, Huawei and Ericsson environments and international telecom projects, I bring deep domain expertise in solving complex network engineering challenges.
+
+Today, I am combining this experience with Python, AI and software development to build practical engineering applications that automate analysis, improve troubleshooting and turn network data into actionable intelligence.
 
 > **My approach:** Combine Telecom experience, trustworthy data and useful automation to solve real operational problems.
 
@@ -30,15 +32,22 @@ My career has involved working with leading telecom technology environments, inc
 ## 🚀 Featured Projects
 
 ### [CellCap AI](https://github.com/jhagyani/CellCap-AI)
-**AI-Based 4G/5G Cell Congestion & Capacity Predictor**
+**AI-Enabled RAN Capacity Intelligence & Spatial Analysis Platform**
 
 An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking.
+
+Technology stack:
+Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
+
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7611ae93-408a-4488-b632-7edc8eb20f0c" />
 
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
-**AI-Assisted Intelligence to 4G/5G Network KPI Troubleshooting**
+**AI-Assisted 4G/5G Network Intelligence & Troubleshooting Copilot**
 
 A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser.
+
+Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processing.
+
 <img width="1200" height="627" alt="image" src="https://github.com/user-attachments/assets/9be0841c-ec75-4f74-b119-ed06ac8ca22a" />
 
 
@@ -46,6 +55,11 @@ A browser-based network intelligence prototype with cell screening, cross-layer 
 **Network-level and cell-level feature trial assessment**
 
 A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries.
+
+Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows.
+
+https://lnkd.in/p/gYxSt4NM
+
 <img width="1171" height="831" alt="image" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
 
 ### RAN Troubleshooting Copilot
