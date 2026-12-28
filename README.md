@@ -37,8 +37,9 @@ Today, I am combining this experience with Python, AI and software development t
 
 An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking. [🔗LinkedIn Project Showcase](https://lnkd.in/p/g5xqgPVK)
 
-Technology stack:
-Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
+**Technology stack:** Python | Streamlit | Pandas | NumPy | Scikit-learn | Plotly | OpenPyXL | ReportLab
+
+*Optional:* OpenAI integration for LLM-assisted narratives.
 
 **CellCap AI RAN capacity and spatial analysis dashboard**
 <img width="1280" height="720" alt="CellCap AI RAN capacity and spatial analysis dashboard" src="https://github.com/user-attachments/assets/7611ae93-408a-4488-b632-7edc8eb20f0c" />
@@ -49,7 +50,9 @@ Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
 
 A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser. [🔗LinkedIn Project Showcase](https://lnkd.in/p/g8ttmYmR)
 
-Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processing.
+**Technology stack:** HTML5 | CSS3 | JavaScript | JSZip (browser-side XLSX processing)
+
+*Optional component:* Python-based local LLM bridge for configured model/provider integration.
 
 **RANova AI network intelligence and troubleshooting dashboard**
 <img width="1200" height="627" alt="RANova AI network intelligence and troubleshooting dashboard" src="https://github.com/user-attachments/assets/9be0841c-ec75-4f74-b119-ed06ac8ca22a" />
@@ -61,7 +64,9 @@ Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processi
 
 A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries. [🔗LinkedIn Project Showcase](https://lnkd.in/p/gYxSt4NM)
 
-Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows. 
+**Technology stack:** HTML5 | CSS3 | Vanilla JavaScript | Chart.js | SheetJS | Browser Local Storage
+
+*AI workflow:* Structured prompt generation for use with an external AI assistant; no direct AI API integration is currently built into the application.
 
 **4G/5G feature trial KPI comparison dashboard**
 <img width="1171" height="831" alt="4G/5G feature trial KPI comparison dashboard" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
