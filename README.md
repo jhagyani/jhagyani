@@ -63,6 +63,8 @@ Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workfl
 **4G/5G feature trial KPI comparison dashboard**
 <img width="1171" height="831" alt="image" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
 
+**Additional Projects – In Development**
+
 ### RAN Troubleshooting Copilot
 **Telecom knowledge and troubleshooting project**
 
