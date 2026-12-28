@@ -2,7 +2,7 @@
 
 # Gyanendra Kumar
 
-<img src="assets/telecom-ai-banner.jpg"
+<img src="assets/Telecom%20and%20AI%20Innovation%20Banner.png"
      width="100%"
      alt="Gyanendra Kumar - Telecom Engineering and AI Automation">
 
