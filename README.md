@@ -13,19 +13,19 @@
 
 ## 👋 About Me
 
-I am a Telecom and Network Engineering professional with **19+ years of experience** in RAN planning, optimization, network performance and multi-vendor 4G/5G technologies.
+I am a Telecom Engineering and AI Automation professional with 19+ years of experience in wireless network engineering, technical solution development, network performance optimization and engineering problem-solving.
 
-I am building on that engineering foundation by developing practical skills and applications in **Python, AI integration and workflow automation**. My work brings together domain expertise, data analytics and software development to make complex engineering workflows more efficient and actionable.
+My career has involved working with leading telecom technology environments, including Nokia, Huawei and Ericsson, supporting network operators and projects across multiple international markets.
 
-> **My approach:** Combine engineering experience, trustworthy data and useful automation to solve real operational problems.
+> **My approach:** Combine Telecom experience, trustworthy data and useful automation to solve real operational problems.
 
 ## 🎯 What I Work On
 
-- 📡 **Telecom engineering:** LTE/5G NR, RAN performance, optimization, capacity and mobility.
-- 📊 **Engineering analytics:** KPI analysis, cell screening, feature-trial assessment and evidence correlation.
-- 🤖 **AI-enabled workflows:** LLM-assisted investigation, engineering knowledge retrieval and decision support.
-- 🐍 **Application development:** Python, Django, JavaScript and browser-based engineering tools.
-- ⚙️ **Automation:** Turning repetitive analysis and reporting tasks into repeatable workflows.
+**Telecom engineering:** LTE/5G Radio Network Planning and Optimization, RAN performance, Network Slicing and Orchestration, Feature Testing and Optimization, Multi-vendor Network Environments.
+**Engineering analytics:** KPI analysis, cell screening, feature-trial assessment and evidence correlation.
+**AI-enabled workflows:** LLM-assisted investigation, engineering knowledge retrieval and decision support.
+**Application development:** Python, Django, JavaScript and browser-based engineering tools.
+**Automation:** Turning repetitive analysis and reporting tasks into repeatable workflows.
 
 ## 🚀 Featured Projects
 
