@@ -21,8 +21,8 @@ My career has involved working with leading telecom technology environments, inc
 
 ## 🎯 What I Work On
 
-**Telecom engineering:** LTE/5G Radio Network Planning and Optimization, RAN performance, Network Slicing and Orchestration, Feature Testing and Optimization, Multi-vendor Network Environments.
-**Engineering analytics:** KPI analysis, cell screening, feature-trial assessment and evidence correlation.
+-**Telecom engineering:** LTE/5G Radio Network Planning and Optimization, RAN performance, Network Slicing and Orchestration, Feature Testing and Optimization, Multi-vendor Network Environments.
+-**Engineering analytics:** KPI analysis, cell screening, feature-trial assessment and evidence correlation.
 **AI-enabled workflows:** LLM-assisted investigation, engineering knowledge retrieval and decision support.
 **Application development:** Python, Django, JavaScript and browser-based engineering tools.
 **Automation:** Turning repetitive analysis and reporting tasks into repeatable workflows.
