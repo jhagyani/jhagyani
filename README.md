@@ -39,6 +39,7 @@ An offline-first LTE/5G engineering decision-support application for busy-hour c
 Technology stack:
 Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
 
+**CellCap AI RAN capacity and spatial analysis dashboard**
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7611ae93-408a-4488-b632-7edc8eb20f0c" />
 
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
@@ -48,6 +49,7 @@ A browser-based network intelligence prototype with cell screening, cross-layer 
 
 Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processing.
 
+**RANova AI network intelligence and troubleshooting dashboard**
 <img width="1200" height="627" alt="image" src="https://github.com/user-attachments/assets/9be0841c-ec75-4f74-b119-ed06ac8ca22a" />
 
 
@@ -58,8 +60,7 @@ A browser-based application for comparing pre-trial and post-trial KPI performan
 
 Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows. 
 
-
-
+**4G/5G feature trial KPI comparison dashboard**
 <img width="1171" height="831" alt="image" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
 
 ### RAN Troubleshooting Copilot
