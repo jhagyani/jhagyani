@@ -30,9 +30,10 @@ My career has involved working with leading telecom technology environments, inc
 ## 🚀 Featured Projects
 
 ### [CellCap AI](https://github.com/jhagyani/CellCap-AI)
-**Predictive RAN Capacity Intelligence & Optimization Platform**
+**AI-Based 4G/5G Cell Congestion & Capacity Predictor**
 
 An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking.
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7611ae93-408a-4488-b632-7edc8eb20f0c" />
 
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
 **Offline-first LTE/5G Network Intelligence & Investigation**
