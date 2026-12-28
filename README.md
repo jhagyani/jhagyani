@@ -99,7 +99,7 @@ Real-world engineering challenge
 
 ## ✍️ Knowledge Sharing
 
-I share perspectives on the changing role of RAN engineers, AI-assisted optimization and the future of network operations through my LinkedIn activity and newsletter(https://www.linkedin.com/newsletters/ran-engineering-2-0-7541351298038706176/).
+I share perspectives on the changing role of RAN engineers, AI-assisted optimization and the future of network operations through my LinkedIn activity and newsletter, [RAN Engineering 2.0](https://www.linkedin.com/newsletters/ran-engineering-2-0-7541351298038706176/).
 
 ## 🤝 Connect
 
