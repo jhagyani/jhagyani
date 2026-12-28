@@ -1,0 +1,13 @@
+GITHUB PROFILE SETUP FOR jhagyani
+
+1. Sign in to https://github.com/jhagyani (https://github.com/dashboard is your personal dashboard, not your public profile URL).
+2. Click + > New repository.
+3. Repository name: jhagyani (must match username exactly). Visibility: Public.
+4. Create repository (you can initialize with a README).
+5. In the new repository, use Add file > Upload files to upload README.md AND the assets folder containing telecom-ai-banner.jpg. If a README already exists, edit/replace its content with the supplied README.md.
+6. Commit changes to the default branch.
+7. Visit https://github.com/jhagyani to check the rendered profile.
+8. Edit profile to set display name Gyanendra Kumar, bio, and LinkedIn URL if desired.
+9. Replace placeholder project notes with verified public repository or deployment links when ready.
+
+IMPORTANT: Do not share GitHub passwords or access tokens. No account changes were made by this package.
