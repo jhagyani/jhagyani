@@ -46,6 +46,7 @@ A browser-based network intelligence prototype with cell screening, cross-layer 
 **Network-level and cell-level feature trial assessment**
 
 A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries.
+<img width="1171" height="831" alt="image" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
 
 ### RAN Troubleshooting Copilot
 **Telecom knowledge and troubleshooting project**
