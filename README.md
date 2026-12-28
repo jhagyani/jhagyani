@@ -34,7 +34,7 @@ Today, I am combining this experience with Python, AI and software development t
 ### [CellCap AI](https://github.com/jhagyani/CellCap-AI)
 **AI-Enabled RAN Capacity Intelligence & Spatial Analysis Platform**
 
-An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking.
+An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking. https://lnkd.in/p/g5xqgPVK
 
 Technology stack:
 Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
@@ -44,7 +44,7 @@ Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
 **AI-Assisted 4G/5G Network Intelligence & Troubleshooting Copilot**
 
-A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser.
+A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser. https://lnkd.in/p/g8ttmYmR
 
 Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processing.
 
