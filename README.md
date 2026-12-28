@@ -3,7 +3,9 @@
 # Gyanendra Kumar
 
 ### Telecom Engineering | AI Automation | Python Development
-
+<img src="assets/github-profile-banner.png"
+     width="100%"
+     alt="Gyanendra Kumar - Telecom Engineering and AI Automation">
 **Bridging 19+ years of RAN engineering experience with practical AI-powered solutions**
 
 [![GitHub](https://img.shields.io/badge/GitHub-jhagyani-181717?logo=github)](https://github.com/jhagyani)
