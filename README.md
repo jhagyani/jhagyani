@@ -34,7 +34,7 @@ Today, I am combining this experience with Python, AI and software development t
 ### [CellCap AI](https://github.com/jhagyani/CellCap-AI)
 **AI-Enabled RAN Capacity Intelligence & Spatial Analysis Platform**
 
-An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking. [🔗 LinkedIn Project Showcase](https://lnkd.in/p/g5xqgPVK)
+An offline-first LTE/5G engineering decision-support application for busy-hour capacity analysis. It brings together KPI screening, geospatial site and cell context, forecasting, evidence-linked recommendations, scenario analysis and engineering action tracking. [🔗LinkedIn Project Showcase](https://lnkd.in/p/g5xqgPVK)
 
 Technology stack:
 Python | Streamlit | Pandas | Plotly | Scikit-learn | Predictive Analytics
