@@ -54,11 +54,11 @@ Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processi
 ### [4G/5G Feature Trial Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
 **Network-level and cell-level feature trial assessment**
 
-A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries.
+A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries. https://lnkd.in/p/gYxSt4NM
 
-Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows.
+Technology used: HTML, CSS, JavaScript, Chart.js, SheetJS and AI-assisted workflows. 
 
-https://lnkd.in/p/gYxSt4NM
+
 
 <img width="1171" height="831" alt="image" src="https://github.com/user-attachments/assets/c42e7065-5960-4b3d-9243-2bb3359b6ba4" />
 
