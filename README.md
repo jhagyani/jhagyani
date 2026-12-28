@@ -36,9 +36,11 @@ An offline-first LTE/5G engineering decision-support application for busy-hour c
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7611ae93-408a-4488-b632-7edc8eb20f0c" />
 
 ### [RANova AI](https://github.com/jhagyani/RANova-AI)
-**Offline-first LTE/5G Network Intelligence & Investigation**
+**AI-Assisted Intelligence to 4G/5G Network KPI Troubleshooting**
 
 A browser-based network intelligence prototype with cell screening, cross-layer evidence correlation, engineering investigation briefs, executive reporting and an evidence-grounded Copilot. Optional LLM explanations use a separately configured local bridge; the core evidence workflow can run locally in the browser.
+<img width="1200" height="627" alt="image" src="https://github.com/user-attachments/assets/9be0841c-ec75-4f74-b119-ed06ac8ca22a" />
+
 
 ### [4G/5G Feature Trial Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
 **Network-level and cell-level feature trial assessment**
