@@ -51,7 +51,7 @@ A browser-based application for comparing pre-trial and post-trial KPI performan
 ### RAN Troubleshooting Copilot
 **Telecom knowledge and troubleshooting project**
 
-A private development project exploring document-based telecom knowledge extraction and AI-assisted LTE troubleshooting workflows. The repository is private and is not publicly accessible.
+A private development project exploring document-based telecom knowledge extraction and AI-assisted LTE troubleshooting workflows. The repository is private and is not publicly accessible yet.
 
 ## 🧰 Technology & Domain
 
