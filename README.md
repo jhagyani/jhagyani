@@ -55,6 +55,7 @@ Technology stack: HTML, CSS, JavaScript, Python and browser-based Excel processi
 
 ### [4G/5G Feature Trial Impact Analyzer](https://github.com/jhagyani/feature-trial-impact-analyzer)
 **Network-level and cell-level feature trial assessment**
+**[🌐 Live Demo](https://jhagyani.github.io/feature-trial-impact-analyzer/) | [📂 Source Code](https://github.com/jhagyani/feature-trial-impact-analyzer)**
 
 A browser-based application for comparing pre-trial and post-trial KPI performance, reviewing daily network trends, checking configured guardrails and preparing engineering and executive summaries. [🔗LinkedIn Project Showcase](https://lnkd.in/p/gYxSt4NM)
 
